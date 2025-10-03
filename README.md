@@ -1,4 +1,6 @@
 # geo--OCR
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+
 An OCR-powered web app that converts images into editable text with translation support. Built with simplicity, speed, and accessibility in mind.
 # Pic2Words - OCR & Translate
 
